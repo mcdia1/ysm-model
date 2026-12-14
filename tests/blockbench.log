@@ -1,0 +1,23 @@
+log Three.js r129
+log %cBlockbench 5.2.4 Web (Chromium) border: 2px solid #3e90ff; padding: 4px 8px; font-size: 1.2em;
+log Switching to plugin CDN mirror. Restart to apply.
+log All plugin installations resolved
+log Web shell rejection: error
+Web shell message: Object
+['object', '5.2.4', ['project', 'java_block', 'bedrock_voxel_shape', 'bedrock_entity_file', 'bedrock', 'bedrock_old', 'obj', 'gltf', 'fbx', 'collada', 'stl', 'modded_entity', 'optifine_entity', 'optifine_part', 'skin_model', 'image'], 'function', 'object']
+['chihaya_anon_arm', 14, 38, 1, 512, 8, 'parallel1']
+saved dict_keys(['meta', 'name', 'model_identifier', 'visible_box', 'variable_placeholders', 'multi_file_ruleset', 'variable_placeholder_buttons', 'bedrock_animation_mode', 'timeline_setups', 'unhandled_root_fields', 'resolution', 'elements', 'groups', 'outliner', 'textures', 'animations']) 70691 {'format_version': '5.0', 'model_format': 'bedrock', 'box_uv': False} data:image/png;base64,iVB
+log Read project file
+log Empty project
+log After project import
+log After geometry export
+reopened [14, 38, 1, 8, 512]
+PASS arm hierarchy, pivots, transforms, all faces and UV rectangles, embedded PNG
+['chihaya_anon', 102, 372, 1, 512, 115, 'idle']
+saved dict_keys(['meta', 'name', 'model_identifier', 'visible_box', 'variable_placeholders', 'multi_file_ruleset', 'variable_placeholder_buttons', 'bedrock_animation_mode', 'timeline_setups', 'unhandled_root_fields', 'resolution', 'elements', 'groups', 'outliner', 'textures', 'animations', 'animation_variable_placeholders']) 4177562 {'format_version': '5.0', 'model_format': 'bedrock', 'box_uv': False} data:image/png;base64,iVB
+log Read project file
+log Empty project
+log After project import
+log After geometry export
+reopened [102, 372, 1, 115, 512]
+PASS main hierarchy, pivots, transforms, all faces and UV rectangles, embedded PNG

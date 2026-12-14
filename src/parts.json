@@ -1,0 +1,2978 @@
+[
+  {
+    "bone": "Head",
+    "material": "face",
+    "front": [
+      1,
+      1
+    ]
+  },
+  {
+    "bone": "Blink",
+    "material": "closed",
+    "front": [
+      79,
+      111
+    ]
+  },
+  {
+    "bone": "AllHead",
+    "material": "neck",
+    "front": [
+      386,
+      306
+    ]
+  },
+  {
+    "bone": "UpperBody",
+    "material": "skin",
+    "front": [
+      37,
+      240
+    ]
+  },
+  {
+    "bone": "UpperBody",
+    "material": "belly",
+    "front": [
+      442,
+      175
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "blue",
+    "front": [
+      1,
+      111
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "skin",
+    "front": [
+      43,
+      306
+    ]
+  },
+  {
+    "bone": "SleeveL",
+    "material": "stripe",
+    "front": [
+      273,
+      1
+    ]
+  },
+  {
+    "bone": "LowerSleeveL",
+    "material": "blue",
+    "front": [
+      494,
+      134
+    ]
+  },
+  {
+    "bone": "LeftHand",
+    "material": "palm",
+    "front": [
+      266,
+      340
+    ]
+  },
+  {
+    "bone": "LeftLeg",
+    "material": "lining",
+    "front": [
+      410,
+      134
+    ]
+  },
+  {
+    "bone": "LeftLeg",
+    "material": "leg",
+    "front": [
+      14,
+      155
+    ]
+  },
+  {
+    "bone": "LeftLowerLeg",
+    "material": "shin",
+    "front": [
+      248,
+      155
+    ]
+  },
+  {
+    "bone": "BootL",
+    "material": "boot",
+    "front": [
+      227,
+      286
+    ]
+  },
+  {
+    "bone": "LeftLowerLeg",
+    "material": "leather",
+    "front": [
+      480,
+      155
+    ]
+  },
+  {
+    "bone": "BootL",
+    "material": "sole",
+    "front": [
+      296,
+      354
+    ]
+  },
+  {
+    "bone": "BootL",
+    "material": "sole",
+    "front": [
+      69,
+      306
+    ]
+  },
+  {
+    "bone": "SleeveR",
+    "material": "blue",
+    "front": [
+      229,
+      57
+    ]
+  },
+  {
+    "bone": "LowerSleeveR",
+    "material": "blue",
+    "front": [
+      92,
+      155
+    ]
+  },
+  {
+    "bone": "RightHand",
+    "material": "palm",
+    "front": [
+      280,
+      340
+    ]
+  },
+  {
+    "bone": "RightLeg",
+    "material": "lining",
+    "front": [
+      466,
+      134
+    ]
+  },
+  {
+    "bone": "RightLeg",
+    "material": "leg",
+    "front": [
+      118,
+      155
+    ]
+  },
+  {
+    "bone": "RightLowerLeg",
+    "material": "shin",
+    "front": [
+      272,
+      155
+    ]
+  },
+  {
+    "bone": "BootR",
+    "material": "boot",
+    "front": [
+      279,
+      286
+    ]
+  },
+  {
+    "bone": "RightLowerLeg",
+    "material": "leather",
+    "front": [
+      1,
+      175
+    ]
+  },
+  {
+    "bone": "BootR",
+    "material": "sole",
+    "front": [
+      324,
+      354
+    ]
+  },
+  {
+    "bone": "BootR",
+    "material": "sole",
+    "front": [
+      95,
+      306
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "rose",
+    "front": [
+      259,
+      252
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "rose",
+    "front": [
+      145,
+      366
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "pink",
+    "front": [
+      479,
+      347
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "lightpink",
+    "front": [
+      271,
+      366
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "shadehair",
+    "front": [
+      421,
+      296
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "rose",
+    "front": [
+      229,
+      275
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "rose",
+    "front": [
+      509,
+      395
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "pink",
+    "front": [
+      113,
+      226
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "pink",
+    "front": [
+      13,
+      377
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "lightpink",
+    "front": [
+      378,
+      340
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "rose",
+    "front": [
+      241,
+      275
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "rose",
+    "front": [
+      33,
+      377
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "pink",
+    "front": [
+      443,
+      226
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "pink",
+    "front": [
+      53,
+      377
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "rose",
+    "front": [
+      9,
+      252
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "rose",
+    "front": [
+      384,
+      324
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "pink",
+    "front": [
+      23,
+      252
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "pink",
+    "front": [
+      73,
+      377
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "lightpink",
+    "front": [
+      251,
+      296
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "lightpink",
+    "front": [
+      508,
+      347
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "rose",
+    "front": [
+      253,
+      275
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "rose",
+    "front": [
+      93,
+      377
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "pink",
+    "front": [
+      263,
+      296
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "lightpink",
+    "front": [
+      20,
+      332
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "pink",
+    "front": [
+      509,
+      366
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "pink",
+    "front": [
+      225,
+      306
+    ]
+  },
+  {
+    "bone": "HairFringe",
+    "material": "rose",
+    "front": [
+      319,
+      306
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "shadehair",
+    "front": [
+      141,
+      111
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "rose",
+    "front": [
+      382,
+      175
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "pink",
+    "front": [
+      126,
+      211
+    ]
+  },
+  {
+    "bone": "HairBackUpper",
+    "material": "shadehair",
+    "front": [
+      337,
+      1
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "shadehair",
+    "front": [
+      1,
+      134
+    ]
+  },
+  {
+    "bone": "HairBackUpper",
+    "material": "rose",
+    "front": [
+      307,
+      1
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "rose",
+    "front": [
+      498,
+      194
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "rose",
+    "front": [
+      294,
+      340
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "rose",
+    "front": [
+      95,
+      395
+    ]
+  },
+  {
+    "bone": "HairBackUpper",
+    "material": "pink",
+    "front": [
+      133,
+      1
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "pink",
+    "front": [
+      504,
+      155
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "pink",
+    "front": [
+      308,
+      340
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "pink",
+    "front": [
+      107,
+      395
+    ]
+  },
+  {
+    "bone": "HairBackUpper",
+    "material": "pink",
+    "front": [
+      67,
+      1
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "pink",
+    "front": [
+      297,
+      111
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "pink",
+    "front": [
+      142,
+      340
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "pink",
+    "front": [
+      44,
+      391
+    ]
+  },
+  {
+    "bone": "HairBackUpper",
+    "material": "lightpink",
+    "front": [
+      91,
+      1
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "lightpink",
+    "front": [
+      210,
+      175
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "lightpink",
+    "front": [
+      234,
+      340
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "lightpink",
+    "front": [
+      131,
+      395
+    ]
+  },
+  {
+    "bone": "HairBackUpper",
+    "material": "rose",
+    "front": [
+      207,
+      1
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "rose",
+    "front": [
+      340,
+      194
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "rose",
+    "front": [
+      322,
+      340
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "rose",
+    "front": [
+      143,
+      395
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "rose",
+    "front": [
+      505,
+      286
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "pink",
+    "front": [
+      275,
+      296
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "pink",
+    "front": [
+      302,
+      155
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "rose",
+    "front": [
+      219,
+      252
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "pink",
+    "front": [
+      229,
+      252
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "skin",
+    "front": [
+      255,
+      347
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "ear",
+    "front": [
+      263,
+      347
+    ]
+  },
+  {
+    "bone": "HairSideL",
+    "material": "rose",
+    "front": [
+      506,
+      175
+    ]
+  },
+  {
+    "bone": "HairSideL",
+    "material": "pink",
+    "front": [
+      79,
+      252
+    ]
+  },
+  {
+    "bone": "HairSideL",
+    "material": "pink",
+    "front": [
+      237,
+      372
+    ]
+  },
+  {
+    "bone": "HairSideL",
+    "material": "lightpink",
+    "front": [
+      86,
+      403
+    ]
+  },
+  {
+    "bone": "HairSideL",
+    "material": "rose",
+    "front": [
+      446,
+      360
+    ]
+  },
+  {
+    "bone": "HairTendrilL",
+    "material": "rose",
+    "front": [
+      287,
+      296
+    ]
+  },
+  {
+    "bone": "HairTendrilL",
+    "material": "pink",
+    "front": [
+      367,
+      275
+    ]
+  },
+  {
+    "bone": "HairTendrilL",
+    "material": "pink",
+    "front": [
+      95,
+      347
+    ]
+  },
+  {
+    "bone": "HairTendrilL",
+    "material": "lightpink",
+    "front": [
+      118,
+      403
+    ]
+  },
+  {
+    "bone": "EarringL",
+    "material": "metal",
+    "front": [
+      43,
+      360
+    ]
+  },
+  {
+    "bone": "EarringL",
+    "material": "metal",
+    "front": [
+      155,
+      226
+    ]
+  },
+  {
+    "bone": "EarringL",
+    "material": "sapphire",
+    "front": [
+      265,
+      275
+    ]
+  },
+  {
+    "bone": "EarringL",
+    "material": "ice",
+    "front": [
+      454,
+      360
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "pink",
+    "front": [
+      503,
+      296
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "rose",
+    "front": [
+      265,
+      372
+    ]
+  },
+  {
+    "bone": "HairBackUpper",
+    "material": "rose",
+    "front": [
+      399,
+      85
+    ]
+  },
+  {
+    "bone": "HairBackUpper",
+    "material": "pink",
+    "front": [
+      174,
+      194
+    ]
+  },
+  {
+    "bone": "OuterLockL",
+    "material": "rose",
+    "front": [
+      1,
+      226
+    ]
+  },
+  {
+    "bone": "OuterLockL",
+    "material": "pink",
+    "front": [
+      15,
+      226
+    ]
+  },
+  {
+    "bone": "OuterLockL",
+    "material": "pink",
+    "front": [
+      103,
+      252
+    ]
+  },
+  {
+    "bone": "OuterLockL",
+    "material": "rose",
+    "front": [
+      141,
+      315
+    ]
+  },
+  {
+    "bone": "OuterLockL",
+    "material": "pink",
+    "front": [
+      271,
+      347
+    ]
+  },
+  {
+    "bone": "OuterLockL",
+    "material": "pink",
+    "front": [
+      457,
+      377
+    ]
+  },
+  {
+    "bone": "InnerLockL",
+    "material": "pink",
+    "front": [
+      29,
+      226
+    ]
+  },
+  {
+    "bone": "InnerLockL",
+    "material": "pink",
+    "front": [
+      43,
+      226
+    ]
+  },
+  {
+    "bone": "InnerLockL",
+    "material": "rose",
+    "front": [
+      115,
+      252
+    ]
+  },
+  {
+    "bone": "InnerLockL",
+    "material": "pink",
+    "front": [
+      151,
+      315
+    ]
+  },
+  {
+    "bone": "InnerLockL",
+    "material": "pink",
+    "front": [
+      279,
+      347
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "rose",
+    "front": [
+      339,
+      111
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "lightpink",
+    "front": [
+      86,
+      211
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "rose",
+    "front": [
+      203,
+      296
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "pink",
+    "front": [
+      311,
+      296
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "pink",
+    "front": [
+      326,
+      155
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "rose",
+    "front": [
+      239,
+      252
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "pink",
+    "front": [
+      249,
+      252
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "skin",
+    "front": [
+      287,
+      347
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "ear",
+    "front": [
+      295,
+      347
+    ]
+  },
+  {
+    "bone": "HairSideR",
+    "material": "rose",
+    "front": [
+      188,
+      194
+    ]
+  },
+  {
+    "bone": "HairSideR",
+    "material": "pink",
+    "front": [
+      127,
+      252
+    ]
+  },
+  {
+    "bone": "HairSideR",
+    "material": "pink",
+    "front": [
+      293,
+      372
+    ]
+  },
+  {
+    "bone": "HairSideR",
+    "material": "lightpink",
+    "front": [
+      182,
+      403
+    ]
+  },
+  {
+    "bone": "HairSideR",
+    "material": "rose",
+    "front": [
+      470,
+      360
+    ]
+  },
+  {
+    "bone": "HairTendrilR",
+    "material": "rose",
+    "front": [
+      37,
+      315
+    ]
+  },
+  {
+    "bone": "HairTendrilR",
+    "material": "pink",
+    "front": [
+      387,
+      275
+    ]
+  },
+  {
+    "bone": "HairTendrilR",
+    "material": "pink",
+    "front": [
+      135,
+      347
+    ]
+  },
+  {
+    "bone": "HairTendrilR",
+    "material": "lightpink",
+    "front": [
+      214,
+      403
+    ]
+  },
+  {
+    "bone": "EarringR",
+    "material": "metal",
+    "front": [
+      139,
+      360
+    ]
+  },
+  {
+    "bone": "EarringR",
+    "material": "metal",
+    "front": [
+      171,
+      226
+    ]
+  },
+  {
+    "bone": "EarringR",
+    "material": "sapphire",
+    "front": [
+      289,
+      275
+    ]
+  },
+  {
+    "bone": "EarringR",
+    "material": "ice",
+    "front": [
+      478,
+      360
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "pink",
+    "front": [
+      350,
+      306
+    ]
+  },
+  {
+    "bone": "HairCap",
+    "material": "rose",
+    "front": [
+      321,
+      372
+    ]
+  },
+  {
+    "bone": "HairBackUpper",
+    "material": "rose",
+    "front": [
+      413,
+      85
+    ]
+  },
+  {
+    "bone": "HairBackUpper",
+    "material": "pink",
+    "front": [
+      216,
+      194
+    ]
+  },
+  {
+    "bone": "OuterLockR",
+    "material": "rose",
+    "front": [
+      57,
+      226
+    ]
+  },
+  {
+    "bone": "OuterLockR",
+    "material": "pink",
+    "front": [
+      71,
+      226
+    ]
+  },
+  {
+    "bone": "OuterLockR",
+    "material": "pink",
+    "front": [
+      151,
+      252
+    ]
+  },
+  {
+    "bone": "OuterLockR",
+    "material": "rose",
+    "front": [
+      161,
+      315
+    ]
+  },
+  {
+    "bone": "OuterLockR",
+    "material": "pink",
+    "front": [
+      303,
+      347
+    ]
+  },
+  {
+    "bone": "OuterLockR",
+    "material": "pink",
+    "front": [
+      1,
+      382
+    ]
+  },
+  {
+    "bone": "InnerLockR",
+    "material": "pink",
+    "front": [
+      85,
+      226
+    ]
+  },
+  {
+    "bone": "InnerLockR",
+    "material": "pink",
+    "front": [
+      99,
+      226
+    ]
+  },
+  {
+    "bone": "InnerLockR",
+    "material": "rose",
+    "front": [
+      163,
+      252
+    ]
+  },
+  {
+    "bone": "InnerLockR",
+    "material": "pink",
+    "front": [
+      171,
+      315
+    ]
+  },
+  {
+    "bone": "InnerLockR",
+    "material": "pink",
+    "front": [
+      311,
+      347
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "rose",
+    "front": [
+      371,
+      111
+    ]
+  },
+  {
+    "bone": "HairBackLower",
+    "material": "lightpink",
+    "front": [
+      102,
+      211
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "band",
+    "front": [
+      180,
+      354
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "denim",
+    "front": [
+      53,
+      286
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "blue",
+    "front": [
+      465,
+      226
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "black",
+    "front": [
+      333,
+      315
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "black",
+    "front": [
+      502,
+      382
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "chain",
+    "front": [
+      286,
+      403
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "metal",
+    "front": [
+      486,
+      360
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "metal",
+    "front": [
+      336,
+      340
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "gem",
+    "front": [
+      211,
+      360
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "button",
+    "front": [
+      223,
+      360
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "button",
+    "front": [
+      153,
+      377
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "button",
+    "front": [
+      235,
+      360
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "button",
+    "front": [
+      163,
+      377
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "chain",
+    "front": [
+      202,
+      391
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "black",
+    "front": [
+      216,
+      391
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "charcoal",
+    "front": [
+      227,
+      395
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "navy",
+    "front": [
+      460,
+      211
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "blue",
+    "front": [
+      77,
+      372
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "blue",
+    "front": [
+      418,
+      194
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "lapel",
+    "front": [
+      360,
+      324
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "blue",
+    "front": [
+      349,
+      372
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "denim",
+    "front": [
+      173,
+      377
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "lapel",
+    "front": [
+      326,
+      403
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "blue",
+    "front": [
+      193,
+      377
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "blue",
+    "front": [
+      358,
+      403
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "denim",
+    "front": [
+      213,
+      377
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "lapel",
+    "front": [
+      390,
+      403
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "blue",
+    "front": [
+      233,
+      377
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "blue",
+    "front": [
+      422,
+      403
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "denim",
+    "front": [
+      253,
+      377
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "lapel",
+    "front": [
+      454,
+      403
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "denim",
+    "front": [
+      273,
+      377
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "lapel",
+    "front": [
+      486,
+      403
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "denim",
+    "front": [
+      175,
+      347
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "blue",
+    "front": [
+      9,
+      366
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "denim",
+    "front": [
+      185,
+      347
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "lapel",
+    "front": [
+      343,
+      347
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "denim",
+    "front": [
+      434,
+      324
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "blue",
+    "front": [
+      444,
+      324
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "blue",
+    "front": [
+      230,
+      391
+    ]
+  },
+  {
+    "bone": "CollarL",
+    "material": "lapel",
+    "front": [
+      57,
+      407
+    ]
+  },
+  {
+    "bone": "SleeveL",
+    "material": "denim",
+    "front": [
+      220,
+      387
+    ]
+  },
+  {
+    "bone": "SleeveL",
+    "material": "blue",
+    "front": [
+      441,
+      387
+    ]
+  },
+  {
+    "bone": "SleeveL",
+    "material": "blue",
+    "front": [
+      410,
+      332
+    ]
+  },
+  {
+    "bone": "SleeveL",
+    "material": "denim",
+    "front": [
+      419,
+      315
+    ]
+  },
+  {
+    "bone": "SleeveL",
+    "material": "blue",
+    "front": [
+      66,
+      324
+    ]
+  },
+  {
+    "bone": "LowerSleeveL",
+    "material": "blue",
+    "front": [
+      159,
+      240
+    ]
+  },
+  {
+    "bone": "LowerSleeveL",
+    "material": "denim",
+    "front": [
+      60,
+      332
+    ]
+  },
+  {
+    "bone": "CuffL",
+    "material": "cuff",
+    "front": [
+      45,
+      264
+    ]
+  },
+  {
+    "bone": "CuffL",
+    "material": "denim",
+    "front": [
+      501,
+      332
+    ]
+  },
+  {
+    "bone": "CuffL",
+    "material": "navy",
+    "front": [
+      463,
+      382
+    ]
+  },
+  {
+    "bone": "CuffL",
+    "material": "blue",
+    "front": [
+      359,
+      347
+    ]
+  },
+  {
+    "bone": "LeftHand",
+    "material": "palm",
+    "front": [
+      81,
+      382
+    ]
+  },
+  {
+    "bone": "LeftHand",
+    "material": "finger",
+    "front": [
+      263,
+      395
+    ]
+  },
+  {
+    "bone": "LeftHand",
+    "material": "finger",
+    "front": [
+      287,
+      395
+    ]
+  },
+  {
+    "bone": "LeftHand",
+    "material": "finger",
+    "front": [
+      311,
+      395
+    ]
+  },
+  {
+    "bone": "LeftHand",
+    "material": "finger",
+    "front": [
+      335,
+      395
+    ]
+  },
+  {
+    "bone": "LeftLowerLeg",
+    "material": "boot",
+    "front": [
+      460,
+      354
+    ]
+  },
+  {
+    "bone": "LeftLowerLeg",
+    "material": "zip",
+    "front": [
+      163,
+      1
+    ]
+  },
+  {
+    "bone": "LeftLowerLeg",
+    "material": "metal",
+    "front": [
+      114,
+      324
+    ]
+  },
+  {
+    "bone": "LeftLowerLeg",
+    "material": "pull",
+    "front": [
+      187,
+      275
+    ]
+  },
+  {
+    "bone": "BootL",
+    "material": "leather",
+    "front": [
+      121,
+      306
+    ]
+  },
+  {
+    "bone": "BootL",
+    "material": "leather",
+    "front": [
+      147,
+      306
+    ]
+  },
+  {
+    "bone": "BootL",
+    "material": "boot",
+    "front": [
+      436,
+      332
+    ]
+  },
+  {
+    "bone": "BootL",
+    "material": "welt",
+    "front": [
+      353,
+      382
+    ]
+  },
+  {
+    "bone": "BootL",
+    "material": "sole",
+    "front": [
+      349,
+      366
+    ]
+  },
+  {
+    "bone": "BootL",
+    "material": "welt",
+    "front": [
+      14,
+      387
+    ]
+  },
+  {
+    "bone": "BootL",
+    "material": "leather",
+    "front": [
+      91,
+      275
+    ]
+  },
+  {
+    "bone": "BootL",
+    "material": "zip",
+    "front": [
+      335,
+      85
+    ]
+  },
+  {
+    "bone": "BootL",
+    "material": "metal",
+    "front": [
+      286,
+      391
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "chain",
+    "front": [
+      300,
+      391
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "black",
+    "front": [
+      314,
+      391
+    ]
+  },
+  {
+    "bone": "JacketBody",
+    "material": "charcoal",
+    "front": [
+      383,
+      395
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "navy",
+    "front": [
+      478,
+      211
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "blue",
+    "front": [
+      93,
+      372
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "blue",
+    "front": [
+      430,
+      194
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "lapel",
+    "front": [
+      372,
+      324
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "blue",
+    "front": [
+      377,
+      372
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "denim",
+    "front": [
+      283,
+      377
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "lapel",
+    "front": [
+      153,
+      407
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "blue",
+    "front": [
+      303,
+      377
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "blue",
+    "front": [
+      185,
+      407
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "denim",
+    "front": [
+      323,
+      377
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "lapel",
+    "front": [
+      217,
+      407
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "blue",
+    "front": [
+      343,
+      377
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "blue",
+    "front": [
+      249,
+      407
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "denim",
+    "front": [
+      363,
+      377
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "lapel",
+    "front": [
+      281,
+      407
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "denim",
+    "front": [
+      383,
+      377
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "lapel",
+    "front": [
+      313,
+      407
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "denim",
+    "front": [
+      195,
+      347
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "blue",
+    "front": [
+      25,
+      366
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "denim",
+    "front": [
+      205,
+      347
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "lapel",
+    "front": [
+      383,
+      347
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "denim",
+    "front": [
+      474,
+      324
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "blue",
+    "front": [
+      484,
+      324
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "blue",
+    "front": [
+      328,
+      391
+    ]
+  },
+  {
+    "bone": "CollarR",
+    "material": "lapel",
+    "front": [
+      393,
+      407
+    ]
+  },
+  {
+    "bone": "SleeveR",
+    "material": "denim",
+    "front": [
+      244,
+      387
+    ]
+  },
+  {
+    "bone": "SleeveR",
+    "material": "blue",
+    "front": [
+      461,
+      387
+    ]
+  },
+  {
+    "bone": "SleeveR",
+    "material": "blue",
+    "front": [
+      488,
+      332
+    ]
+  },
+  {
+    "bone": "SleeveR",
+    "material": "denim",
+    "front": [
+      497,
+      315
+    ]
+  },
+  {
+    "bone": "SleeveR",
+    "material": "blue",
+    "front": [
+      90,
+      324
+    ]
+  },
+  {
+    "bone": "LowerSleeveR",
+    "material": "blue",
+    "front": [
+      185,
+      240
+    ]
+  },
+  {
+    "bone": "LowerSleeveR",
+    "material": "denim",
+    "front": [
+      84,
+      332
+    ]
+  },
+  {
+    "bone": "CuffR",
+    "material": "cuff",
+    "front": [
+      85,
+      264
+    ]
+  },
+  {
+    "bone": "CuffR",
+    "material": "denim",
+    "front": [
+      78,
+      340
+    ]
+  },
+  {
+    "bone": "CuffR",
+    "material": "navy",
+    "front": [
+      66,
+      387
+    ]
+  },
+  {
+    "bone": "CuffR",
+    "material": "blue",
+    "front": [
+      399,
+      347
+    ]
+  },
+  {
+    "bone": "RightHand",
+    "material": "palm",
+    "front": [
+      121,
+      382
+    ]
+  },
+  {
+    "bone": "RightHand",
+    "material": "finger",
+    "front": [
+      419,
+      395
+    ]
+  },
+  {
+    "bone": "RightHand",
+    "material": "finger",
+    "front": [
+      443,
+      395
+    ]
+  },
+  {
+    "bone": "RightHand",
+    "material": "finger",
+    "front": [
+      467,
+      395
+    ]
+  },
+  {
+    "bone": "RightHand",
+    "material": "finger",
+    "front": [
+      491,
+      395
+    ]
+  },
+  {
+    "bone": "RightLowerLeg",
+    "material": "boot",
+    "front": [
+      486,
+      354
+    ]
+  },
+  {
+    "bone": "RightLowerLeg",
+    "material": "zip",
+    "front": [
+      177,
+      1
+    ]
+  },
+  {
+    "bone": "RightLowerLeg",
+    "material": "metal",
+    "front": [
+      136,
+      324
+    ]
+  },
+  {
+    "bone": "RightLowerLeg",
+    "material": "pull",
+    "front": [
+      201,
+      275
+    ]
+  },
+  {
+    "bone": "BootR",
+    "material": "leather",
+    "front": [
+      173,
+      306
+    ]
+  },
+  {
+    "bone": "BootR",
+    "material": "leather",
+    "front": [
+      199,
+      306
+    ]
+  },
+  {
+    "bone": "BootR",
+    "material": "boot",
+    "front": [
+      14,
+      340
+    ]
+  },
+  {
+    "bone": "BootR",
+    "material": "welt",
+    "front": [
+      409,
+      382
+    ]
+  },
+  {
+    "bone": "BootR",
+    "material": "sole",
+    "front": [
+      375,
+      366
+    ]
+  },
+  {
+    "bone": "BootR",
+    "material": "welt",
+    "front": [
+      118,
+      387
+    ]
+  },
+  {
+    "bone": "BootR",
+    "material": "leather",
+    "front": [
+      107,
+      275
+    ]
+  },
+  {
+    "bone": "BootR",
+    "material": "zip",
+    "front": [
+      351,
+      85
+    ]
+  },
+  {
+    "bone": "BootR",
+    "material": "metal",
+    "front": [
+      384,
+      391
+    ]
+  },
+  {
+    "bone": "SkirtWaist",
+    "material": "satin",
+    "front": [
+      82,
+      354
+    ]
+  },
+  {
+    "bone": "SkirtWaist",
+    "material": "pearl",
+    "front": [
+      197,
+      382
+    ]
+  },
+  {
+    "bone": "SkirtWaist",
+    "material": "fold",
+    "front": [
+      223,
+      315
+    ]
+  },
+  {
+    "bone": "SkirtWaist",
+    "material": "lining",
+    "front": [
+      397,
+      252
+    ]
+  },
+  {
+    "bone": "LeftLeg",
+    "material": "fold",
+    "front": [
+      322,
+      134
+    ]
+  },
+  {
+    "bone": "SkirtFrontL",
+    "material": "fold",
+    "front": [
+      265,
+      111
+    ]
+  },
+  {
+    "bone": "SkirtFrontL",
+    "material": "satin",
+    "front": [
+      112,
+      175
+    ]
+  },
+  {
+    "bone": "SkirtFrontL",
+    "material": "pearl",
+    "front": [
+      148,
+      175
+    ]
+  },
+  {
+    "bone": "SkirtFrontL",
+    "material": "satin",
+    "front": [
+      431,
+      111
+    ]
+  },
+  {
+    "bone": "SkirtFrontL",
+    "material": "white",
+    "front": [
+      42,
+      211
+    ]
+  },
+  {
+    "bone": "SkirtFrontL",
+    "material": "white",
+    "front": [
+      198,
+      324
+    ]
+  },
+  {
+    "bone": "SkirtFrontL",
+    "material": "pearl",
+    "front": [
+      109,
+      372
+    ]
+  },
+  {
+    "bone": "SkirtFrontL",
+    "material": "satin",
+    "front": [
+      31,
+      399
+    ]
+  },
+  {
+    "bone": "SkirtFrontL",
+    "material": "fold",
+    "front": [
+      244,
+      194
+    ]
+  },
+  {
+    "bone": "SkirtFrontL",
+    "material": "pearl",
+    "front": [
+      181,
+      315
+    ]
+  },
+  {
+    "bone": "SkirtSideL",
+    "material": "lining",
+    "front": [
+      367,
+      57
+    ]
+  },
+  {
+    "bone": "SkirtSideL",
+    "material": "pearl",
+    "front": [
+      105,
+      134
+    ]
+  },
+  {
+    "bone": "SkirtSideL",
+    "material": "satin",
+    "front": [
+      475,
+      226
+    ]
+  },
+  {
+    "bone": "SkirtSideL",
+    "material": "satin",
+    "front": [
+      173,
+      85
+    ]
+  },
+  {
+    "bone": "SkirtSideL",
+    "material": "pearl",
+    "front": [
+      266,
+      194
+    ]
+  },
+  {
+    "bone": "SkirtSideL",
+    "material": "white",
+    "front": [
+      15,
+      85
+    ]
+  },
+  {
+    "bone": "SkirtSideL",
+    "material": "satin",
+    "front": [
+      338,
+      175
+    ]
+  },
+  {
+    "bone": "SkirtSideL",
+    "material": "satin",
+    "front": [
+      453,
+      85
+    ]
+  },
+  {
+    "bone": "SkirtSideL",
+    "material": "pearl",
+    "front": [
+      462,
+      194
+    ]
+  },
+  {
+    "bone": "SkirtSideL",
+    "material": "pearl",
+    "front": [
+      135,
+      226
+    ]
+  },
+  {
+    "bone": "SkirtSideL",
+    "material": "satin",
+    "front": [
+      276,
+      194
+    ]
+  },
+  {
+    "bone": "SkirtSideL",
+    "material": "pearl",
+    "front": [
+      313,
+      275
+    ]
+  },
+  {
+    "bone": "SkirtSideL",
+    "material": "satin",
+    "front": [
+      225,
+      347
+    ]
+  },
+  {
+    "bone": "SkirtBackL",
+    "material": "fold",
+    "front": [
+      73,
+      57
+    ]
+  },
+  {
+    "bone": "SkirtBackL",
+    "material": "white",
+    "front": [
+      285,
+      57
+    ]
+  },
+  {
+    "bone": "SkirtBackL",
+    "material": "white",
+    "front": [
+      52,
+      175
+    ]
+  },
+  {
+    "bone": "SkirtBackL",
+    "material": "satin",
+    "front": [
+      1,
+      85
+    ]
+  },
+  {
+    "bone": "SkirtBackL",
+    "material": "pearl",
+    "front": [
+      244,
+      175
+    ]
+  },
+  {
+    "bone": "SkirtBackL",
+    "material": "pearl",
+    "front": [
+      427,
+      85
+    ]
+  },
+  {
+    "bone": "SkirtBackL",
+    "material": "white",
+    "front": [
+      374,
+      194
+    ]
+  },
+  {
+    "bone": "TrainL",
+    "material": "fold",
+    "front": [
+      105,
+      57
+    ]
+  },
+  {
+    "bone": "TrainL",
+    "material": "satin",
+    "front": [
+      423,
+      57
+    ]
+  },
+  {
+    "bone": "TrainL",
+    "material": "pearl",
+    "front": [
+      83,
+      85
+    ]
+  },
+  {
+    "bone": "TrainL",
+    "material": "satin",
+    "front": [
+      131,
+      85
+    ]
+  },
+  {
+    "bone": "TrainL",
+    "material": "pearl",
+    "front": [
+      124,
+      175
+    ]
+  },
+  {
+    "bone": "TrainL",
+    "material": "satin",
+    "front": [
+      76,
+      211
+    ]
+  },
+  {
+    "bone": "TrainL",
+    "material": "white",
+    "front": [
+      323,
+      296
+    ]
+  },
+  {
+    "bone": "TrainL",
+    "material": "fold",
+    "front": [
+      215,
+      275
+    ]
+  },
+  {
+    "bone": "TrainL",
+    "material": "satin",
+    "front": [
+      37,
+      252
+    ]
+  },
+  {
+    "bone": "RightLeg",
+    "material": "fold",
+    "front": [
+      352,
+      134
+    ]
+  },
+  {
+    "bone": "SkirtFrontR",
+    "material": "fold",
+    "front": [
+      259,
+      85
+    ]
+  },
+  {
+    "bone": "SkirtFrontR",
+    "material": "satin",
+    "front": [
+      443,
+      111
+    ]
+  },
+  {
+    "bone": "SkirtFrontR",
+    "material": "pearl",
+    "front": [
+      115,
+      134
+    ]
+  },
+  {
+    "bone": "SkirtFrontR",
+    "material": "satin",
+    "front": [
+      441,
+      85
+    ]
+  },
+  {
+    "bone": "SkirtFrontR",
+    "material": "white",
+    "front": [
+      292,
+      175
+    ]
+  },
+  {
+    "bone": "SkirtFrontR",
+    "material": "white",
+    "front": [
+      177,
+      296
+    ]
+  },
+  {
+    "bone": "SkirtFrontR",
+    "material": "pearl",
+    "front": [
+      250,
+      340
+    ]
+  },
+  {
+    "bone": "SkirtFrontR",
+    "material": "satin",
+    "front": [
+      259,
+      360
+    ]
+  },
+  {
+    "bone": "SkirtFrontR",
+    "material": "fold",
+    "front": [
+      136,
+      175
+    ]
+  },
+  {
+    "bone": "SkirtFrontR",
+    "material": "pearl",
+    "front": [
+      407,
+      275
+    ]
+  },
+  {
+    "bone": "SkirtSideR",
+    "material": "lining",
+    "front": [
+      391,
+      57
+    ]
+  },
+  {
+    "bone": "SkirtSideR",
+    "material": "pearl",
+    "front": [
+      455,
+      111
+    ]
+  },
+  {
+    "bone": "SkirtSideR",
+    "material": "satin",
+    "front": [
+      145,
+      226
+    ]
+  },
+  {
+    "bone": "SkirtSideR",
+    "material": "satin",
+    "front": [
+      25,
+      85
+    ]
+  },
+  {
+    "bone": "SkirtSideR",
+    "material": "pearl",
+    "front": [
+      348,
+      175
+    ]
+  },
+  {
+    "bone": "SkirtSideR",
+    "material": "white",
+    "front": [
+      337,
+      57
+    ]
+  },
+  {
+    "bone": "SkirtSideR",
+    "material": "satin",
+    "front": [
+      168,
+      175
+    ]
+  },
+  {
+    "bone": "SkirtSideR",
+    "material": "satin",
+    "front": [
+      463,
+      85
+    ]
+  },
+  {
+    "bone": "SkirtSideR",
+    "material": "pearl",
+    "front": [
+      286,
+      194
+    ]
+  },
+  {
+    "bone": "SkirtSideR",
+    "material": "pearl",
+    "front": [
+      472,
+      194
+    ]
+  },
+  {
+    "bone": "SkirtSideR",
+    "material": "satin",
+    "front": [
+      296,
+      194
+    ]
+  },
+  {
+    "bone": "SkirtSideR",
+    "material": "pearl",
+    "front": [
+      325,
+      275
+    ]
+  },
+  {
+    "bone": "SkirtSideR",
+    "material": "satin",
+    "front": [
+      245,
+      347
+    ]
+  },
+  {
+    "bone": "SkirtBackR",
+    "material": "fold",
+    "front": [
+      137,
+      57
+    ]
+  },
+  {
+    "bone": "SkirtBackR",
+    "material": "white",
+    "front": [
+      299,
+      57
+    ]
+  },
+  {
+    "bone": "SkirtBackR",
+    "material": "white",
+    "front": [
+      84,
+      175
+    ]
+  },
+  {
+    "bone": "SkirtBackR",
+    "material": "satin",
+    "front": [
+      313,
+      57
+    ]
+  },
+  {
+    "bone": "SkirtBackR",
+    "material": "pearl",
+    "front": [
+      276,
+      175
+    ]
+  },
+  {
+    "bone": "SkirtBackR",
+    "material": "pearl",
+    "front": [
+      145,
+      85
+    ]
+  },
+  {
+    "bone": "SkirtBackR",
+    "material": "white",
+    "front": [
+      390,
+      194
+    ]
+  },
+  {
+    "bone": "TrainR",
+    "material": "fold",
+    "front": [
+      169,
+      57
+    ]
+  },
+  {
+    "bone": "TrainR",
+    "material": "satin",
+    "front": [
+      443,
+      57
+    ]
+  },
+  {
+    "bone": "TrainR",
+    "material": "pearl",
+    "front": [
+      269,
+      57
+    ]
+  },
+  {
+    "bone": "TrainR",
+    "material": "satin",
+    "front": [
+      159,
+      85
+    ]
+  },
+  {
+    "bone": "TrainR",
+    "material": "pearl",
+    "front": [
+      507,
+      111
+    ]
+  },
+  {
+    "bone": "TrainR",
+    "material": "satin",
+    "front": [
+      306,
+      194
+    ]
+  },
+  {
+    "bone": "TrainR",
+    "material": "white",
+    "front": [
+      335,
+      296
+    ]
+  },
+  {
+    "bone": "TrainR",
+    "material": "fold",
+    "front": [
+      51,
+      252
+    ]
+  },
+  {
+    "bone": "TrainR",
+    "material": "satin",
+    "front": [
+      65,
+      252
+    ]
+  },
+  {
+    "bone": "SkirtPoint",
+    "material": "white",
+    "front": [
+      427,
+      1
+    ]
+  },
+  {
+    "bone": "SkirtPoint",
+    "material": "white",
+    "front": [
+      457,
+      1
+    ]
+  },
+  {
+    "bone": "SkirtPoint",
+    "material": "white",
+    "front": [
+      463,
+      286
+    ]
+  },
+  {
+    "bone": "SkirtPoint",
+    "material": "pearl",
+    "front": [
+      1,
+      360
+    ]
+  },
+  {
+    "bone": "SkirtPoint",
+    "material": "pearl",
+    "front": [
+      393,
+      377
+    ]
+  },
+  {
+    "bone": "TrainCenter",
+    "material": "pearl",
+    "front": [
+      479,
+      1
+    ]
+  },
+  {
+    "bone": "TrainCenter",
+    "material": "white",
+    "front": [
+      463,
+      57
+    ]
+  },
+  {
+    "bone": "TrainCenter",
+    "material": "pearl",
+    "front": [
+      171,
+      275
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "spec": 2,
+  "metadata": {
+    "name": "千早爱音 · MyGO!!!!! 演出服",
+    "tips": "Chihaya Anon  /  非官方同人模型 · 个人使用"
+  },
+  "properties": {
+    "height_scale": 0.7,
+    "width_scale": 0.7,
+    "default_texture": "default",
+    "preview_animation": "idle",
+    "merge_multiline_expr": true,
+    "extra_animation": {
+      "extra0": "动作 1",
+      "extra1": "动作 2",
+      "extra2": "动作 3",
+      "extra3": "动作 4",
+      "extra4": "动作 5",
+      "extra5": "动作 6",
+      "extra6": "动作 7",
+      "extra7": "动作 8"
+    }
+  },
+  "files": {
+    "player": {
+      "model": {
+        "main": "models/main.json",
+        "arm": "models/arm.json"
+      },
+      "animation": {
+        "main": "animations/main.animation.json",
+        "arm": "animations/arm.animation.json",
+        "fp_arm": "animations/fp.arm.animation.json",
+        "extra": "animations/extra.animation.json"
+      },
+      "animation_controllers": [],
+      "texture": [
+        "textures/default.png"
+      ]
+    }
+  }
+}

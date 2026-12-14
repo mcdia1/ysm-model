@@ -1,0 +1,656 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.unknown",
+    "texture_width": 128,
+    "texture_height": 128,
+    "visible_bounds_width": 7,
+    "visible_bounds_height": 9,
+    "visible_bounds_offset": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "Root",
+     "pivot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "MAllBody",
+     "parent": "Root",
+     "pivot": [
+      0,
+      20.65,
+      0
+     ]
+    },
+    {
+     "name": "AllBody",
+     "parent": "MAllBody",
+     "pivot": [
+      0,
+      20.65,
+      0
+     ]
+    },
+    {
+     "name": "UpBody",
+     "parent": "AllBody",
+     "pivot": [
+      0,
+      20.65,
+      0
+     ]
+    },
+    {
+     "name": "UpperBody",
+     "parent": "UpBody",
+     "pivot": [
+      0,
+      20.65,
+      0
+     ]
+    },
+    {
+     "name": "AllHead",
+     "parent": "UpperBody",
+     "pivot": [
+      0,
+      32.425,
+      -0.025
+     ]
+    },
+    {
+     "name": "MHead",
+     "parent": "AllHead",
+     "pivot": [
+      0,
+      33.05,
+      0
+     ]
+    },
+    {
+     "name": "Head",
+     "parent": "MHead",
+     "pivot": [
+      0,
+      33.05,
+      0
+     ]
+    },
+    {
+     "name": "Hair",
+     "parent": "Head",
+     "pivot": [
+      -0.14783,
+      37.76957,
+      0.42174
+     ]
+    },
+    {
+     "name": "front_h1",
+     "parent": "Hair",
+     "pivot": [
+      0,
+      40.5,
+      -4.2
+     ]
+    },
+    {
+     "name": "corner_h1",
+     "parent": "Hair",
+     "pivot": [
+      -4.37735,
+      36.62243,
+      -2.86577
+     ]
+    },
+    {
+     "name": "FLongHair",
+     "parent": "Hair",
+     "pivot": [
+      0.325,
+      35.56866,
+      5.28289
+     ]
+    },
+    {
+     "name": "MLongHair",
+     "parent": "FLongHair",
+     "pivot": [
+      0.325,
+      35.5687,
+      5.28289
+     ]
+    },
+    {
+     "name": "LongHair",
+     "parent": "MLongHair",
+     "pivot": [
+      0.325,
+      35.5687,
+      5.28289
+     ]
+    },
+    {
+     "name": "hl_side",
+     "parent": "LongHair",
+     "pivot": [
+      0,
+      32.71651,
+      5.24811
+     ]
+    },
+    {
+     "name": "hl_m",
+     "parent": "LongHair",
+     "pivot": [
+      0,
+      38.12846,
+      4.81781
+     ]
+    },
+    {
+     "name": "Ribbon",
+     "parent": "Hair",
+     "pivot": [
+      -4.75,
+      37.95,
+      3.6
+     ],
+     "rotation": [
+      -1.82257,
+      33.0231,
+      8.40116
+     ]
+    },
+    {
+     "name": "Face",
+     "parent": "Head",
+     "pivot": [
+      -1.05,
+      16.05,
+      -4.5
+     ]
+    },
+    {
+     "name": "Eyes",
+     "parent": "Face",
+     "pivot": [
+      -1.05,
+      16.05,
+      -4.5
+     ]
+    },
+    {
+     "name": "Eyebrow",
+     "parent": "Eyes",
+     "pivot": [
+      0,
+      36,
+      -3
+     ]
+    },
+    {
+     "name": "RightEyebrow",
+     "parent": "Eyebrow",
+     "pivot": [
+      -2.875,
+      35.85,
+      -3.2
+     ]
+    },
+    {
+     "name": "LeftEyebrow",
+     "parent": "Eyebrow",
+     "pivot": [
+      2.875,
+      35.85,
+      -3.2
+     ]
+    },
+    {
+     "name": "Eyelid",
+     "parent": "Eyes",
+     "pivot": [
+      0,
+      35.05,
+      -3.075
+     ]
+    },
+    {
+     "name": "RightEyelid",
+     "parent": "Eyelid",
+     "pivot": [
+      -2.325,
+      34.55,
+      -3.075
+     ]
+    },
+    {
+     "name": "RightEyesBase",
+     "parent": "RightEyelid",
+     "pivot": [
+      -2.2875,
+      35.05,
+      -3.0875
+     ]
+    },
+    {
+     "name": "RightPupil",
+     "parent": "RightEyesBase",
+     "pivot": [
+      -2.325,
+      35.05,
+      -3.125
+     ]
+    },
+    {
+     "name": "LeftEyelid",
+     "parent": "Eyelid",
+     "pivot": [
+      2.325,
+      34.55,
+      -3.075
+     ]
+    },
+    {
+     "name": "LeftEyesBase",
+     "parent": "LeftEyelid",
+     "pivot": [
+      2.35,
+      35.05,
+      -3.0875
+     ]
+    },
+    {
+     "name": "LeftPupil",
+     "parent": "LeftEyesBase",
+     "pivot": [
+      2.325,
+      35.05,
+      -3.125
+     ]
+    },
+    {
+     "name": "LeftShoulderLocator",
+     "parent": "Head",
+     "pivot": [
+      3,
+      42.8,
+      0
+     ]
+    },
+    {
+     "name": "RightShoulderLocator",
+     "parent": "Head",
+     "pivot": [
+      -3,
+      42.8,
+      0
+     ]
+    },
+    {
+     "name": "Breast",
+     "parent": "UpperBody",
+     "pivot": [
+      -0.0125,
+      28.74747,
+      -2.15834
+     ],
+     "rotation": [
+      -32.5,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Arm",
+     "parent": "UpperBody",
+     "pivot": [
+      -0.2,
+      31.275,
+      0
+     ]
+    },
+    {
+     "name": "LeftArm",
+     "parent": "Arm",
+     "pivot": [
+      3.4,
+      31.025,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      -18
+     ]
+    },
+    {
+     "name": "LeftForeArm",
+     "parent": "LeftArm",
+     "pivot": [
+      4.125,
+      25.075,
+      0.025
+     ]
+    },
+    {
+     "name": "LeftHand",
+     "parent": "LeftForeArm",
+     "pivot": [
+      4.125,
+      19.575,
+      0.025
+     ]
+    },
+    {
+     "name": "LeftHandLocator",
+     "parent": "LeftHand",
+     "pivot": [
+      4.125,
+      19.575,
+      0.025
+     ]
+    },
+    {
+     "name": "SheathLocator",
+     "parent": "LeftHand",
+     "pivot": [
+      4.125,
+      19.575,
+      0.025
+     ]
+    },
+    {
+     "name": "LeftWaistLocator",
+     "parent": "LeftHand",
+     "pivot": [
+      4.125,
+      19.575,
+      0.025
+     ]
+    },
+    {
+     "name": "RightArm",
+     "parent": "Arm",
+     "pivot": [
+      -3.4,
+      31.025,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      18
+     ]
+    },
+    {
+     "name": "RightForeArm",
+     "parent": "RightArm",
+     "pivot": [
+      -4.125,
+      25.075,
+      0.025
+     ]
+    },
+    {
+     "name": "RightHand",
+     "parent": "RightForeArm",
+     "pivot": [
+      -4.125,
+      19.575,
+      0.025
+     ]
+    },
+    {
+     "name": "RightHandLocator",
+     "parent": "RightHand",
+     "pivot": [
+      -4.125,
+      19.575,
+      0.025
+     ]
+    },
+    {
+     "name": "BladeLocator",
+     "parent": "RightHand",
+     "pivot": [
+      -4.125,
+      19.575,
+      0.025
+     ]
+    },
+    {
+     "name": "Collar",
+     "parent": "UpperBody",
+     "pivot": [
+      0,
+      30.925,
+      -0.025
+     ],
+     "rotation": [
+      -15,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "ElytraLocator",
+     "parent": "UpperBody",
+     "pivot": [
+      0,
+      31.65,
+      2
+     ]
+    },
+    {
+     "name": "RifleLocator",
+     "parent": "UpperBody",
+     "pivot": [
+      0,
+      25.15,
+      2.3
+     ],
+     "rotation": [
+      0,
+      0,
+      45
+     ]
+    },
+    {
+     "name": "BackpackLocator",
+     "parent": "UpperBody",
+     "pivot": [
+      0,
+      30,
+      0
+     ]
+    },
+    {
+     "name": "PistolLocator",
+     "parent": "UpBody",
+     "pivot": [
+      -4,
+      24.75,
+      -1.6
+     ],
+     "rotation": [
+      -30,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "RightWaistLocator",
+     "parent": "UpBody",
+     "pivot": [
+      -4,
+      23,
+      0
+     ],
+     "rotation": [
+      -5,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "DownBody",
+     "parent": "AllBody",
+     "pivot": [
+      0,
+      20.65,
+      0
+     ]
+    },
+    {
+     "name": "Leg",
+     "parent": "DownBody",
+     "pivot": [
+      0,
+      21.15,
+      0
+     ]
+    },
+    {
+     "name": "LeftLeg",
+     "parent": "Leg",
+     "pivot": [
+      2.4,
+      21.15,
+      0
+     ]
+    },
+    {
+     "name": "LeftLowerLeg",
+     "parent": "LeftLeg",
+     "pivot": [
+      2.2,
+      11.7,
+      0
+     ]
+    },
+    {
+     "name": "LeftFoot",
+     "parent": "LeftLowerLeg",
+     "pivot": [
+      2.1875,
+      2.5,
+      0.1375
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "parent": "Leg",
+     "pivot": [
+      -2.4,
+      21.15,
+      0
+     ]
+    },
+    {
+     "name": "RightLowerLeg",
+     "parent": "RightLeg",
+     "pivot": [
+      -2.2,
+      11.7,
+      0
+     ]
+    },
+    {
+     "name": "RightFoot",
+     "parent": "RightLowerLeg",
+     "pivot": [
+      -2.1875,
+      2.5,
+      -0.1375
+     ]
+    },
+    {
+     "name": "Skirt",
+     "parent": "DownBody",
+     "pivot": [
+      0,
+      23.85,
+      0.1
+     ]
+    },
+    {
+     "name": "RightSkirt",
+     "parent": "Skirt",
+     "pivot": [
+      -3.525,
+      23.9,
+      0.0375
+     ],
+     "rotation": [
+      0,
+      0,
+      17.5
+     ]
+    },
+    {
+     "name": "LeftSkirt",
+     "parent": "Skirt",
+     "pivot": [
+      3.6,
+      23.9,
+      0.0375
+     ],
+     "rotation": [
+      0,
+      0,
+      -17.5
+     ]
+    },
+    {
+     "name": "FrontSkirt",
+     "parent": "Skirt",
+     "pivot": [
+      0,
+      24.25,
+      -2.0125
+     ],
+     "rotation": [
+      -20,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "BackSkirt",
+     "parent": "Skirt",
+     "pivot": [
+      0,
+      24.1,
+      2.4125
+     ],
+     "rotation": [
+      12.5,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "molang",
+     "parent": "Root",
+     "pivot": [
+      0,
+      -0.35,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

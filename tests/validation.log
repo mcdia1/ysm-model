@@ -1,0 +1,31 @@
+PASS  YSM spec 2, UTF-8, exact path closure, ZIP CRC + byte comparison: 8 files
+SHA256 41e133682208e2ea18a42e76f93d31fc2fdefde457335591f51f9a15ece18ebf chihaya_anon_mygo.zip
+PASS  main: 102 bones, 372 cuboids, 2232 unique islands, 1 px gutter each edge
+PASS  arm: 14 bones, 38 cuboids, 228 unique islands, 1 px gutter each edge
+PASS  First-person pivots, full source cube/UV comparison, one yellow sleeve, abdomen material
+PASS  animations/main.animation.json: 50 entries, 55 referenced groups, 11872 timed samples
+PASS  animations/arm.animation.json: 57 entries, 21 referenced groups, 2594 timed samples
+PASS  animations/fp.arm.animation.json: 8 entries, 0 referenced groups, 0 timed samples
+PASS  animations/extra.animation.json: 8 entries, 36 referenced groups, 6210 timed samples
+PASS  Saved BB project + offline roundtrip snapshot: chihaya_anon 115 animation entries
+PASS  Saved BB project + offline roundtrip snapshot: chihaya_anon_arm 8 animation entries
+Bind min/max [-7.86   0.    -4.785] [ 7.86  42.8    5.945]
+Foot range walk 97 -0.0 0.0002
+Foot range run 65 -0.0003 2.3274
+Foot range sneaking 1 -0.0 -0.0
+Foot range sneak 97 -0.0 0.0001
+PASS  Both boot soles at zero, sampled motion bounds: 393 poses, max offset [16.279 30.275 24.197] limit [56, 72, 56]
+PASS  Static checks only. No Minecraft session, YSM engine or MoLang runtime.
+main components: [372] co-oriented overlapping coplanar pairs: []
+arm components: [19, 19] co-oriented overlapping coplanar pairs: []
+PASS  Rest pose oriented-box contact graph and aligned-face checks.
+Archive:  dist/chihaya_anon_mygo.zip
+    testing: animations/arm.animation.json   OK
+    testing: animations/extra.animation.json   OK
+    testing: animations/fp.arm.animation.json   OK
+    testing: animations/main.animation.json   OK
+    testing: models/arm.json          OK
+    testing: models/main.json         OK
+    testing: textures/default.png     OK
+    testing: ysm.json                 OK
+No errors detected in compressed data of dist/chihaya_anon_mygo.zip.
